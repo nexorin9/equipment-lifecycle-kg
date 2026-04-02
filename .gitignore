@@ -1,0 +1,53 @@
+# Environment
+.env
+.env.local
+.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs and temp
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Data (keep only example data)
+# data/
+
+# Neo4j
+*.neo4j/
+
+# Node (if any)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Score and round metadata
+score.json
+
+# IDE
+.vscode/
+.idea/
+*.iml

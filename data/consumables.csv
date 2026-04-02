@@ -1,0 +1,21 @@
+耗材编号,耗材名称,对应设备型号,单位,采购价,供应商编号,安全库存
+CON001,DR平板探测器,Philips DigitalDiagnost C,个,85000,SUP001,2
+CON002,CT球管,GE Revolution Ace,个,380000,SUP002,1
+CON003, MRI射频线圈,Siemens MAGNETOM Aera,套,120000,SUP003,2
+CON004,超声探头（凸阵）,Samsung HS70A,个,45000,SUP004,3
+CON005,生化反应杯,Roche Cobas 8000,个,15,SUP005,500
+CON006,血液分析溶血剂,Sysmex XN-3000,升,280,SUP006,20
+CON007,心电电极片,Philips IntelliVue MX450,片,8,SUP007,500
+CON008,呼吸机管路,Drager Evita V300,套,3200,SUP008,10
+CON009,麻醉蒸发器,Fabius Tiro,个,18000,SUP008,3
+CON010,腹腔镜镜头,Storz IMAGE 1 S,个,55000,SUP009,2
+CON011,胃镜活检钳,Olympus GIF-H290,把,1200,SUP010,20
+CON012,结肠镜注水附件,Olympus CF-H290I,套,2800,SUP010,10
+CON013,血滤管路套装,Fresenius MultiFiltrate,套,1800,SUP011,15
+CON014,ECMO离心泵头,Maquet Cardiohelp,个,85000,SUP012,2
+CON015,牙科高速手机,Kavo Primus 1058,个,3500,SUP013,5
+CON016,X光防护服,Philips DigitalDiagnost C,件,1200,SUP001,10
+CON017,CT注射器,GE Revolution Ace,套,4500,SUP002,8
+CON018,超声耦合剂,Samsung HS70A,桶,45,SUP004,30
+CON019,生化质控品,Roche Cobas 8000,套,1800,SUP005,10
+CON020,血球质控品,Sysmex XN-3000,套,950,SUP006,8

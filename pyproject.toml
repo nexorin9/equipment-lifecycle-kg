@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "equipment-lifecycle-kg"
+version = "0.1.0"
+description = "医疗设备生命周期知识图谱 - 基于 Neo4j 的设备全生命周期管理系统"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Equipment Lifecycle KG Team"}
+]
+keywords = ["neo4j", "knowledge-graph", "medical-equipment", "healthcare", "device-lifecycle"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Healthcare Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "neo4j>=5.14.0",
+    "neomodel>=4.0.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "fastapi>=0.109.0",
+    "uvicorn>=0.27.0",
+    "streamlit>=1.30.0",
+    "pyvis>=0.3.2",
+    "sentence-transformers>=2.3.0",
+    "faiss-cpu>=1.7.4",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "python-dateutil>=2.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-mock>=3.12.0",
+]
+
+[project.scripts]
+kgctl = "src.cli.main:cli"
+
+[project.urls]
+Homepage = "https://github.com/example/equipment-lifecycle-kg"
+Repository = "https://github.com/example/equipment-lifecycle-kg"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.setuptools.package-dir]
+"" = "."
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+asyncio_mode = "auto"
